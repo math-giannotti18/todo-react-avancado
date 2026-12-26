@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #202444;
+  background: linear-gradient(145deg, #edeaff, #f7f9ff 60%, #def6f2);
+}
+main { width: min(100%, 680px); margin: auto; padding: 36px 16px; }
+header, .summary, form, button, li, label, .filters {
+  display: flex;
+  align-items: center;
+}
+header { gap: 8px; font-weight: 800; color: #5840bb; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); letter-spacing: -.05em; margin: 24px 0 12px; }
+.summary { justify-content: space-between; font-size: .9rem; color: #555a72; }
+strong { color: #5840bb; }
+.track { height: 7px; background: #dedaef; border-radius: 8px; margin: 8px 0 28px; }
+.track div { height: 100%; background: #674ade; border-radius: inherit; }
+form, li, section {
+  background: white;
+  border: 1px solid #e2e2f3;
+  border-radius: 16px;
+  box-shadow: 0 5px 16px #31234b08;
+}
+form { padding: 7px; }
+form:focus-within { border-color: #684adb; }
+form input { flex: 1; width: 0; padding: 10px; border: none; font: inherit; color: inherit; }
+button {
+  background: transparent;
+  border: none;
+  color: #575c79;
+  font: 600 .875rem system-ui;
+  min-height: 44px;
+  min-width: 44px;
+  border-radius: 11px;
+  cursor: pointer;
+  justify-content: center;
+}
+button:hover { background: #eeebff; }
+form button { background: #5c42ca; color: white; gap: 6px; }
+form button:hover { background: #4930ab; }
+form button:disabled { background: #7467ac; cursor: default; }
+form span { display: none; }
+.filters { margin: 18px 0 12px; }
+.filters button { flex: 1; }
+[aria-pressed=true] { color: #472ca5; background: #e2dcff; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { margin-bottom: 10px; padding: 8px; gap: 6px; }
+label { flex: 1; min-width: 0; overflow-wrap: anywhere; gap: 12px; padding: 12px 6px; cursor: pointer; }
+[type=checkbox] { flex: none; width: 21px; height: 21px; accent-color: #137c70; cursor: pointer; }
+:checked + span { color: #697080; text-decoration: line-through; }
+li button:hover { background: #ffeded; color: #ad2839; }
+section { padding: 44px 10px; text-align: center; color: #6352bf; }
+h2 { font-size: 1.15rem; margin: 12px 0 4px; color: #202444; }
+p { margin: 0; font-size: .9rem; color: #575c79; }
+@media (min-width: 520px) {
+  main { padding: 8vh 28px; }
+  form span { display: inline; }
+  form button, .filters button { padding: 0 18px; }
+  .filters button { flex: none; }
+}
